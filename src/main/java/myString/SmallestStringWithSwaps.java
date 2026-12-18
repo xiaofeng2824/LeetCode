@@ -78,10 +78,10 @@ public class SmallestStringWithSwaps {
     public static void main(String[] args) {
 
         String s = "dcab";
-        List<List<Integer>> pairs = List.of(
-                List.of(0, 3),
-                List.of(1, 2));
+        // List<List<Integer>> pairs = List.of(
+        //         List.of(0, 3),
+        //         List.of(1, 2));
 
-        System.out.println(smallestStringWithSwaps(s, pairs));
+        // System.out.println(smallestStringWithSwaps(s, pairs));
     }
 }

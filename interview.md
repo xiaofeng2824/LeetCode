@@ -100,10 +100,10 @@
 
 ### 3.1 哈希 / 计数（12 题）
 
-| 题号 | 题目 | 难度 | 优先级 | 来源 | 要点 | 已有题解 | 状态 |
+| 题号 | 题目 | 难度 | 优先级 | 来源 | 要点 | 已有题解 | 状态 ✅ \| ◐ |
 |---:|---|---|---|---|---|---|---|
-| 1 | [两数之和](https://leetcode.cn/problems/two-sum/) | 简单 | P0 | 热100 + 原稿 | 哈希表 | [myArray/twoNum.java](src/main/java/myArray/twoNum.java) |  |
-| 49 | [字母异位词分组](https://leetcode.cn/problems/group-anagrams/) | 中等 | P0 | 热100 + 原稿 | 哈希 + 排序 | [myArray/GroupAnagrams.java](src/main/java/myArray/GroupAnagrams.java) |  |
+| 1 | [两数之和](https://leetcode.cn/problems/two-sum/) | 简单 | P0 | 热100 + 原稿 | 哈希表 | [myArray/twoNum.java](src/main/java/myArray/twoNum.java) | ✅ |
+| 49 | [字母异位词分组](https://leetcode.cn/problems/group-anagrams/) | 中等 | P0 | 热100 + 原稿 | 哈希 + 排序 | [myArray/GroupAnagrams.java](src/main/java/myArray/GroupAnagrams.java) | ✅ |
 | 128 | [最长连续序列](https://leetcode.cn/problems/longest-consecutive-sequence/) | 中等 | P0 | 热100 + 原稿 | 哈希 set，O(n) | [myArray/LongestConsecutive.java](src/main/java/myArray/LongestConsecutive.java) |  |
 | 169 | [多数元素](https://leetcode.cn/problems/majority-element/) | 简单 | P1 | 热100 | — | — |  |
 | 202 | [快乐数](https://leetcode.cn/problems/happy-number/) | 简单 | 扩展 | 扩展 | — | — |  |
