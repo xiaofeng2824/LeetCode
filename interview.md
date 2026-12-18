@@ -104,10 +104,10 @@
 |---:|---|---|---|---|---|---|---|
 | 1 | [两数之和](https://leetcode.cn/problems/two-sum/) | 简单 | P0 | 热100 + 原稿 | 哈希表 | [myArray/twoNum.java](src/main/java/myArray/twoNum.java) | ✅ |
 | 49 | [字母异位词分组](https://leetcode.cn/problems/group-anagrams/) | 中等 | P0 | 热100 + 原稿 | 哈希 + 排序 | [myArray/GroupAnagrams.java](src/main/java/myArray/GroupAnagrams.java) | ✅ |
-| 128 | [最长连续序列](https://leetcode.cn/problems/longest-consecutive-sequence/) | 中等 | P0 | 热100 + 原稿 | 哈希 set，O(n) | [myArray/LongestConsecutive.java](src/main/java/myArray/LongestConsecutive.java) |  |
-| 169 | [多数元素](https://leetcode.cn/problems/majority-element/) | 简单 | P1 | 热100 | — | — |  |
-| 202 | [快乐数](https://leetcode.cn/problems/happy-number/) | 简单 | 扩展 | 扩展 | — | — |  |
-| 205 | [同构字符串](https://leetcode.cn/problems/isomorphic-strings/) | 简单 | 扩展 | 扩展 | — | — |  |
+| 128 | [最长连续序列](https://leetcode.cn/problems/longest-consecutive-sequence/) | 中等 | P0 | 热100 + 原稿 | 哈希 set，O(n) | [myArray/LongestConsecutive.java](src/main/java/myArray/LongestConsecutive.java) | ✅ |
+| 169 | [多数元素](https://leetcode.cn/problems/majority-element/) | 简单 | P1 | 热100 | — | — | ✅ |
+| 202 | [快乐数](https://leetcode.cn/problems/happy-number/) | 简单 | 扩展 | 扩展 | — | — | ✅ |
+| 205 | [同构字符串](https://leetcode.cn/problems/isomorphic-strings/) | 简单 | 扩展 | 扩展 | — | — | ✅ |
 | 219 | [存在重复元素 II](https://leetcode.cn/problems/contains-duplicate-ii/) | 简单 | 扩展 | 扩展 | — | — |  |
 | 242 | [有效的字母异位词](https://leetcode.cn/problems/valid-anagram/) | 简单 | 扩展 | 扩展 | — | [myString/String_04.java](src/main/java/myString/String_04.java) |  |
 | 383 | [赎金信](https://leetcode.cn/problems/ransom-note/) | 简单 | 扩展 | 扩展 | — | — |  |
