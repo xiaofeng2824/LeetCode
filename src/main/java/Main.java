@@ -1,6 +1,9 @@
 import java.util.HashSet;
 import java.util.Scanner;
 import java.util.Set;
+
+import utils.ArrayUtils;
+
 import java.util.List;
 import java.util.Map;
 import java.util.ArrayList;
@@ -11,37 +14,23 @@ import java.util.HashMap;
 // 注意类名必须为 Main, 不要有任何 package xxx 信息
 public class Main {
 
-    public static boolean isIsomorphic(String s, String t) {
-
-        if (s.length() < 2) {
-            return true;
+    public static List<Integer> findDisappearedNumbers(int[] nums) {
+        int[] arr = new int[nums.length + 1];
+        for (int i = 0; i < nums.length; i++) {
+            arr[nums[i]] = 1;
         }
-
-        Map<Character, Character> mapS = new HashMap<>();
-        Map<Character, Character> mapT = new HashMap<>();
-        for (int i = 0; i < s.length(); i++) {
-            char chars = s.charAt(i);
-            char chart = t.charAt(i);
-            if (mapS.containsKey(chars) && mapS.get(chars) != chart) {
-                return false;
+        List<Integer> list = new ArrayList<>();
+        for (int i = 1; i <= nums.length; i++) {
+            if (arr[i] != 1) {
+                list.add(i);
             }
-            if (mapT.containsKey(chart) && mapT.get(chart) != chars) {
-                return false;
-            }
-
-                
-            mapS.put(chars, chart);
-            mapT.put(chart, chars);
-            
-
         }
-        return true;
+        return list;
     }
 
     public static void main(String[] args) {
-        String s1 = "paper";
-        String s2 = "title";
-        System.out.println(isIsomorphic(s1, s2));
-        System.out.println(isIsomorphic("badc", "baba"));
+        int[] nums = ArrayUtils.stringToArray("[4,3,2,7,8,2,3,1]");
+        List<Integer> list = findDisappearedNumbers(nums);
+        System.out.println(list);
     }
 }

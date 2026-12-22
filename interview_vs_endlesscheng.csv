@@ -1,0 +1,153 @@
+﻿题号,题目,链接,EC分类,EC难度,在你的主清单,你的优先级,你的专题,你的难度,建议
+1,两数之和,https://leetcode.cn/problems/two-sum/,哈希表,简单,是,P0,哈希 / 计数,简单,
+2,两数相加,https://leetcode.cn/problems/add-two-numbers/,链表,中等,是,P0,链表,中等,
+4,寻找两个正序数组的中位数,https://leetcode.cn/problems/median-of-two-sorted-arrays/,二分,困难,是,P1,二分查找,困难,
+23,合并 K 个升序链表,https://leetcode.cn/problems/merge-k-sorted-lists/,链表,困难,是,P0,链表,困难,
+50,"Pow(x, n)",https://leetcode.cn/problems/powx-n/,数学,中等,是,P1,位运算 / 数学,中等,
+70,爬楼梯,https://leetcode.cn/problems/climbing-stairs/,动态规划,简单,是,P0,动态规划,简单,
+94,二叉树的中序遍历,https://leetcode.cn/problems/binary-tree-inorder-traversal/,二叉树,简单,是,P0,二叉树 / 树 / BST,简单,
+105,从前序与中序遍历序列构造二叉树,https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-inorder-traversal/,二叉树,中等,是,P1,二叉树 / 树 / BST,中等,
+106,从中序与后序遍历序列构造二叉树,https://leetcode.cn/problems/construct-binary-tree-from-inorder-and-postorder-traversal/,二叉树,中等,是,P1,二叉树 / 树 / BST,中等,
+134,加油站,https://leetcode.cn/problems/gas-station/,贪心,中等,是,P1,贪心,中等,
+137,只出现一次的数字 II,https://leetcode.cn/problems/single-number-ii/,位运算,中等,是,扩展,位运算 / 数学,中等,
+146,LRU 缓存,https://leetcode.cn/problems/lru-cache/,双向链表,中等,是,P0,设计题,中等,
+160,相交链表,https://leetcode.cn/problems/intersection-of-two-linked-lists/,链表,简单,是,P0,链表,简单,
+260,只出现一次的数字 III,https://leetcode.cn/problems/single-number-iii/,位运算,中等,是,扩展,位运算 / 数学,中等,
+275,H 指数 II,https://leetcode.cn/problems/h-index-ii/,二分,中等,否,,,,可选：二分（变体）
+303,区域和检索 - 数组不可变,https://leetcode.cn/problems/range-sum-query-immutable/,前缀和,简单,是,扩展,数组 / 前缀和 / 矩阵,简单,
+304,二维区域和检索 - 矩阵不可变,https://leetcode.cn/problems/range-sum-query-2d-immutable/,前缀和,中等,是,扩展,数组 / 前缀和 / 矩阵,中等,
+307,区域和检索 - 数组可修改,https://leetcode.cn/problems/range-sum-query-mutable/,树状数组,中等,否,,,,进阶：树状数组
+316,去除重复字母,https://leetcode.cn/problems/remove-duplicate-letters/,单调栈,2185,否,,,,可补：单调栈 / 去重 + 字典序
+373,查找和最小的 K 对数字,https://leetcode.cn/problems/find-k-pairs-with-smallest-sums/,优先队列（堆）,中等,是,扩展,堆 / TopK / 优先队列,中等,
+421,数组中两个数的最大异或值,https://leetcode.cn/problems/maximum-xor-of-two-numbers-in-an-array/,位运算,中等,否,,,,可补：位运算 / 字典树
+460,LFU 缓存,https://leetcode.cn/problems/lfu-cache/,双向链表,困难,是,扩展,设计题,困难,
+481,神奇字符串,https://leetcode.cn/problems/magical-string/,脑筋急转弯,中等,否,,,,可选：脑筋急转弯
+630,课程表 III,https://leetcode.cn/problems/course-schedule-iii/,贪心,困难,否,,,,进阶：贪心 + 堆
+741,摘樱桃,https://leetcode.cn/problems/cherry-pickup/,动态规划,困难,否,,,,
+746,使用最小花费爬楼梯,https://leetcode.cn/problems/min-cost-climbing-stairs/,动态规划,1358,否,,,,可选：DP 入门（与 70 模式重复）
+754,到达终点数字,https://leetcode.cn/problems/reach-a-number/,数学,1880,否,,,,
+771,宝石与石头,https://leetcode.cn/problems/jewels-and-stones/,位运算,1165,否,,,,
+782,变为棋盘,https://leetcode.cn/problems/transform-to-chessboard/,思维题,困难,否,,,,
+790,多米诺和托米诺平铺,https://leetcode.cn/problems/domino-and-tromino-tiling/,动态规划,1830,否,,,,
+795,区间子数组个数,https://leetcode.cn/problems/number-of-subarrays-with-bounded-maximum/,滑动窗口,1817,否,,,,
+801,使序列递增的最小交换次数,https://leetcode.cn/problems/minimum-swaps-to-make-sequences-increasing/,动态规划,2066,否,,,,
+823,带因子的二叉树,https://leetcode.cn/problems/binary-trees-with-factors/,动态规划,1900,否,,,,
+834,树中距离之和,https://leetcode.cn/problems/sum-of-distances-in-tree/,动态规划,2197,否,,,,
+857,雇佣 K 名工人的最低成本,https://leetcode.cn/problems/minimum-cost-to-hire-k-workers/,优先队列（堆）,2260,否,,,,进阶：堆 + 贪心
+862,和至少为 K 的最短子数组,https://leetcode.cn/problems/shortest-subarray-with-sum-at-least-k/,单调队列,2307,否,,,,进阶：单调队列
+870,优势洗牌,https://leetcode.cn/problems/advantage-shuffle/,贪心,1648,否,,,,可补：贪心 + 排序
+878,第 N 个神奇数字,https://leetcode.cn/problems/nth-magical-number/,二分,1897,否,,,,
+882,细分图中的可到达节点,https://leetcode.cn/problems/reachable-nodes-in-subdivided-graph/,最短路,2328,否,,,,
+889,根据前序和后序遍历构造二叉树,https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-postorder-traversal/,二叉树,中等,否,,,,可补：二叉树构造
+891,子序列宽度之和,https://leetcode.cn/problems/sum-of-subsequence-widths/,贡献法,2183,否,,,,
+895,最大频率栈,https://leetcode.cn/problems/maximum-frequency-stack/,脑筋急转弯,2028,否,,,,
+907,子数组的最小值之和,https://leetcode.cn/problems/sum-of-subarray-minimums/,单调栈,1976,否,,,,可补：单调栈 / 贡献法
+918,环形子数组的最大和,https://leetcode.cn/problems/maximum-sum-circular-subarray/,动态规划,1777,否,,,,可补：环形数组 DP
+924,尽量减少恶意软件的传播,https://leetcode.cn/problems/minimize-malware-spread/,图 DFS,1869,否,,,,
+928,尽量减少恶意软件的传播 II,https://leetcode.cn/problems/minimize-malware-spread-ii/,图 DFS,1985,否,,,,
+931,下降路径最小和,https://leetcode.cn/problems/minimum-falling-path-sum/,动态规划,1573,否,,,,可补：网格 DP
+940,不同的子序列 II,https://leetcode.cn/problems/distinct-subsequences-ii/,动态规划,1985,否,,,,
+979,在二叉树中分配硬币,https://leetcode.cn/problems/distribute-coins-in-binary-tree/,贡献法,1709,否,,,,
+1000,合并石头的最低成本,https://leetcode.cn/problems/minimum-cost-to-merge-stones/,动态规划,2423,否,,,,
+1015,可被 K 整除的最小整数,https://leetcode.cn/problems/smallest-integer-divisible-by-k/,数学,1875,否,,,,
+1016,子串能表示从 1 到 N 数字的二进制串,https://leetcode.cn/problems/binary-string-with-substrings-representing-1-to-n/,数学,1779,否,,,,
+1019,链表中的下一个更大节点,https://leetcode.cn/problems/next-greater-node-in-linked-list/,单调栈,1571,否,,,,可补：链表 + 单调栈
+1031,两个无重叠子数组的最大和,https://leetcode.cn/problems/maximum-sum-of-two-non-overlapping-subarrays/,前缀和,1680,否,,,,
+1040,移动石子直到连续 II,https://leetcode.cn/problems/moving-stones-until-consecutive-ii/,贪心,2456,否,,,,
+1043,分隔数组以得到最大和,https://leetcode.cn/problems/partition-array-for-maximum-sum/,动态规划,1916,否,,,,
+1079,活字印刷,https://leetcode.cn/problems/letter-tile-possibilities/,动态规划,*非暴力,否,,,,
+1092,最短公共超序列,https://leetcode.cn/problems/shortest-common-supersequence/,动态规划,1977,否,,,,
+1094,拼车,https://leetcode.cn/problems/car-pooling/,差分数组,1441,否,,,,
+1105,填充书架,https://leetcode.cn/problems/filling-bookcase-shelves/,动态规划,2014,否,,,,
+1124,表现良好的最长时间段,https://leetcode.cn/problems/longest-well-performing-interval/,单调栈,1908,否,,,,可补：前缀和 + 单调栈
+1125,最小的必要团队,https://leetcode.cn/problems/smallest-sufficient-team/,动态规划,2251,否,,,,
+1140,石子游戏 II,https://leetcode.cn/problems/stone-game-ii/,动态规划,2035,否,,,,
+1144,递减元素使数组呈锯齿状,https://leetcode.cn/problems/decrease-elements-to-make-array-zigzag/,贪心,1559,否,,,,
+1145,二叉树着色游戏,https://leetcode.cn/problems/binary-tree-coloring-game/,贪心,1741,否,,,,
+1147,段式回文,https://leetcode.cn/problems/longest-chunked-palindrome-decomposition/,贪心,1912,否,,,,
+1155,掷骰子等于目标和的方法数,https://leetcode.cn/problems/number-of-dice-rolls-with-target-sum/,动态规划,1654,否,,,,可补：DP 计数
+1177,构建回文串检测,https://leetcode.cn/problems/can-make-palindrome-from-substring/,前缀和,1848,否,,,,
+1186,删除一次得到子数组最大和,https://leetcode.cn/problems/maximum-subarray-sum-with-one-deletion/,动态规划,1799,否,,,,
+1187,使数组严格递增,https://leetcode.cn/problems/make-array-strictly-increasing/,动态规划,2316,否,,,,
+1210,穿过迷宫的最少移动次数,https://leetcode.cn/problems/minimum-moves-to-reach-target-with-rotations/,最短路,2022,否,,,,
+1223,掷骰子模拟,https://leetcode.cn/problems/dice-roll-simulation/,动态规划,2008,否,,,,
+1227,飞机座位分配概率,https://leetcode.cn/problems/airplane-seat-assignment-probability/,动态规划,中等,否,,,,进阶：数学 / DP
+1234,替换子串得到平衡字符串,https://leetcode.cn/problems/replace-the-substring-for-balanced-string/,滑动窗口,1878,否,,,,可补：滑动窗口
+1235,规划兼职工作,https://leetcode.cn/problems/maximum-profit-in-job-scheduling/,动态规划,2023,否,,,,
+1247,交换字符使得字符串相同,https://leetcode.cn/problems/minimum-swaps-to-make-strings-equal/,贪心,1597,否,,,,
+1254,统计封闭岛屿的数目,https://leetcode.cn/problems/number-of-closed-islands/,网格图,1659,否,,,,进阶：网格 DFS
+1261,在受污染的二叉树中查找元素,https://leetcode.cn/problems/find-elements-in-a-contaminated-binary-tree/,二叉树/位运算,1440,否,,,,
+1262,可被三整除的最大和,https://leetcode.cn/problems/greatest-sum-divisible-by-three/,动态规划/贪心,1762,否,,,,
+1326,灌溉花园的最少水龙头数目,https://leetcode.cn/problems/minimum-number-of-taps-to-open-to-water-a-garden/,贪心,1885,否,,,,
+1330,翻转子数组得到最大的数组值,https://leetcode.cn/problems/reverse-subarray-to-maximize-array-value/,数学,2482,否,,,,
+1334,阈值距离内邻居最少的城市,https://leetcode.cn/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/,最短路,1885,否,,,,进阶：Floyd 最短路
+1335,工作计划的最低难度,https://leetcode.cn/problems/minimum-difficulty-of-a-job-schedule/,动态规划,2034,否,,,,
+1349,参加考试的最大学生数,https://leetcode.cn/problems/maximum-students-taking-exam/,动态规划,2386,否,,,,
+1376,通知所有员工所需的时间,https://leetcode.cn/problems/time-needed-to-inform-all-employees/,树,1561,否,,,,
+1377,T 秒后青蛙的位置,https://leetcode.cn/problems/frog-position-after-t-seconds/,树,1824,否,,,,
+1402,做菜顺序,https://leetcode.cn/problems/reducing-dishes/,贪心,1679,否,,,,
+1439,有序矩阵中的第 k 个最小数组和,https://leetcode.cn/problems/find-the-kth-smallest-sum-of-a-matrix-with-sorted-rows/,优先队列（堆）,2133,否,,,,
+1444,切披萨的方案数,https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/,动态规划,2127,否,,,,
+1457,二叉树中的伪回文路径,https://leetcode.cn/problems/pseudo-palindromic-paths-in-a-binary-tree/,位运算,1405,否,,,,
+1463,摘樱桃 II,https://leetcode.cn/problems/cherry-pickup-ii/,动态规划,1957,否,,,,
+1483,树节点的第 K 个祖先,https://leetcode.cn/problems/kth-ancestor-of-a-tree-node/,LCA,2115,否,,,,
+1494,并行课程 II,https://leetcode.cn/problems/parallel-courses-ii/,动态规划,*非暴力,否,,,,
+1574,删除最短的子数组使剩余数组有序,https://leetcode.cn/problems/shortest-subarray-to-be-removed-to-make-array-sorted/,滑动窗口,1932,否,,,,
+1590,使数组和能被 P 整除,https://leetcode.cn/problems/make-sum-divisible-by-p/,前缀和与哈希表,2039,否,,,,可补：前缀和 + 哈希 / 同余
+1595,连通两组点的最小成本,https://leetcode.cn/problems/minimum-cost-to-connect-two-groups-of-points/,动态规划,2423,否,,,,
+1605,给定行和列的和求可行矩阵,https://leetcode.cn/problems/find-valid-matrix-given-row-and-column-sums/,构造,1868,否,,,,
+1616,分割两个字符串得到回文串,https://leetcode.cn/problems/split-two-strings-to-make-palindrome/,贪心,1868,否,,,,
+1617,统计子树中城市之间最大距离,https://leetcode.cn/problems/count-subtrees-with-max-distance-between-cities/,动态规划,2309,否,,,,
+1638,统计只差一个字符的子串数目,https://leetcode.cn/problems/count-substrings-that-differ-by-one-character/,技巧性枚举,1745,否,,,,
+1653,使字符串平衡的最少删除次数,https://leetcode.cn/problems/minimum-deletions-to-make-string-balanced/,前后缀分解,1794,否,,,,
+1657,确定两个字符串是否接近,https://leetcode.cn/problems/determine-if-two-strings-are-close/,思维题,1530,否,,,,可补：哈希 / 字符串
+1658,将 x 减到 0 的最小操作数,https://leetcode.cn/problems/minimum-operations-to-reduce-x-to-zero/,滑动窗口,1817,否,,,,可补：滑动窗口
+1686,石子游戏 VI,https://leetcode.cn/problems/stone-game-vi/,贪心,2001,否,,,,
+1690,石子游戏 VII,https://leetcode.cn/problems/stone-game-vii/,动态规划,1951,否,,,,
+1691,堆叠长方体的最大高度,https://leetcode.cn/problems/maximum-height-by-stacking-cuboids/,动态规划,2172,否,,,,
+1696,跳跃游戏 VI,https://leetcode.cn/problems/jump-game-vi/,动态规划,1954,否,,,,
+1703,得到连续 K 个 1 的最少相邻交换次数,https://leetcode.cn/problems/minimum-adjacent-swaps-for-k-consecutive-ones/,贪心,2467,否,,,,
+1735,生成乘积数组的方案数,https://leetcode.cn/problems/count-ways-to-make-array-with-product/,数学,2500,否,,,,
+1739,放置盒子,https://leetcode.cn/problems/building-boxes/,数学,2198,否,,,,
+1775,通过最少操作次数使数组的和相等,https://leetcode.cn/problems/equal-sum-arrays-with-minimum-number-of-operations/,贪心,1850,否,,,,
+1782,统计点对的数目,https://leetcode.cn/problems/count-pairs-of-nodes/,滑动窗口,2457,否,,,,
+1798,你能构造出连续值的最大数目,https://leetcode.cn/problems/maximum-number-of-consecutive-values-you-can-make/,贪心,1931,否,,,,
+1803,统计异或值在范围内的数对有多少,https://leetcode.cn/problems/count-pairs-with-xor-in-a-range/,思维题,2479,否,,,,
+1815,得到新鲜甜甜圈的最多组数,https://leetcode.cn/problems/maximum-number-of-groups-getting-fresh-donuts/,动态规划,2559,否,,,,
+1819,序列中不同最大公约数的数目,https://leetcode.cn/problems/number-of-different-subsequences-gcds/,数学,2540,否,,,,
+1824,最少侧跳次数,https://leetcode.cn/problems/minimum-sideway-jumps/,最短路,1778,否,,,,
+1883,准时抵达会议现场的最小跳过休息次数,https://leetcode.cn/problems/minimum-skips-to-arrive-at-meeting-on-time/,动态规划,2588,否,,,,
+1884,鸡蛋掉落-两枚鸡蛋,https://leetcode.cn/problems/egg-drop-with-2-eggs-and-n-floors/,数学,中等,否,,,,进阶：数学
+1900,最佳运动员的比拼回合,https://leetcode.cn/problems/the-earliest-and-latest-rounds-where-players-compete/,贪心,~3000,否,,,,
+1901,寻找峰值 II,https://leetcode.cn/problems/find-a-peak-element-ii/,二分,中等,否,,,,可选：二分（变体）
+1944,队列中可以看到的人数,https://leetcode.cn/problems/number-of-visible-people-in-a-queue/,单调栈,2105,否,,,,
+1954,收集足够苹果的最小花园周长,https://leetcode.cn/problems/minimum-garden-perimeter-to-collect-enough-apples/,数学,1759,否,,,,
+1976,到达目的地的方案数,https://leetcode.cn/problems/number-of-ways-to-arrive-at-destination/,动态规划/最短路,2095,否,,,,进阶：Dijkstra + DP
+1997,访问完所有房间的第一天,https://leetcode.cn/problems/first-day-where-you-have-been-in-all-the-rooms/,动态规划,2260,否,,,,
+2003,每棵子树内缺失的最小基因值,https://leetcode.cn/problems/smallest-missing-genetic-value-in-each-subtree/,树,2415,否,,,,
+2008,出租车的最大盈利,https://leetcode.cn/problems/maximum-earnings-from-taxi/,动态规划,1872,否,,,,
+2106,摘水果,https://leetcode.cn/problems/maximum-fruits-harvested-after-at-most-k-steps/,滑动窗口,2062,否,,,,可补：滑动窗口
+2116,判断一个括号字符串是否有效,https://leetcode.cn/problems/check-if-a-parentheses-string-can-be-valid/,合法括号字符串,2038,否,,,,
+2127,参加会议的最多员工数,https://leetcode.cn/problems/maximum-employees-to-be-invited-to-a-meeting/,基环树,2449,否,,,,
+2132,用邮票贴满网格图,https://leetcode.cn/problems/stamping-the-grid/,差分数组,2364,否,,,,
+2136,全部开花的最早一天,https://leetcode.cn/problems/earliest-possible-day-of-full-bloom/,贪心,2033,否,,,,
+2251,花期内花的数目,https://leetcode.cn/problems/number-of-flowers-in-full-bloom/,差分数组,2022,否,,,,
+2258,逃离火灾,https://leetcode.cn/problems/escape-the-spreading-fire/,网格图,2347,否,,,,
+2304,网格中的最小路径代价,https://leetcode.cn/problems/minimum-path-cost-in-a-grid/,动态规划,1658,否,,,,
+2312,卖木头块,https://leetcode.cn/problems/selling-pieces-of-wood/,动态规划,2363,否,,,,
+2386,找出数组的第 K 大和,https://leetcode.cn/problems/find-the-k-sum-of-an-array/,二分/优先队列（堆）,2648,否,,,,
+2454,下一个更大元素 IV,https://leetcode.cn/problems/next-greater-element-iv/,单调栈,2175,否,,,,
+2477,到达首都的最少油耗,https://leetcode.cn/problems/minimum-fuel-cost-to-report-to-the-capital/,贡献法,2012,否,,,,
+2517,礼盒的最大甜蜜度,https://leetcode.cn/problems/maximum-tastiness-of-candy-basket/,二分,2021,否,,,,
+2558,从数量最多的堆取走礼物,https://leetcode.cn/problems/take-gifts-from-the-richest-pile/,优先队列（堆）,1277,否,,,,
+2594,修车的最少时间,https://leetcode.cn/problems/minimum-time-to-repair-cars/,二分,1915,否,,,,
+2809,使数组和小于等于 x 的最少时间,https://leetcode.cn/problems/minimum-time-to-make-array-sum-at-most-x/,动态规划,2979,否,,,,
+2902,和带限制的子多重集合的数目,https://leetcode.cn/problems/count-of-sub-multisets-with-bounded-sum/,动态规划,2758,否,,,,
+3102,最小化曼哈顿距离,https://leetcode.cn/problems/minimize-manhattan-distances/,数学,2216,否,,,,
+3139,使数组中所有元素相等的最小开销,https://leetcode.cn/problems/minimum-cost-to-equalize-array/,数学,2666,否,,,,
+3225,网格图操作后的最大分数,https://leetcode.cn/problems/maximum-score-from-grid-operations/,动态规划,3028,否,,,,
+3235,判断矩形的两个角落是否可达,https://leetcode.cn/problems/check-if-the-rectangle-corner-is-reachable/,数学,,否,,,,
+LCP 24,数字游戏,https://leetcode.cn/problems/5TxKeK/,优先队列（堆）/贪心,困难,否,,,,
+剑指 Offer 47,礼物的最大价值,https://leetcode.cn/problems/li-wu-de-zui-da-jie-zhi-lcof/,动态规划,中等,否,,,,
+面试题 16.19,水域大小,https://leetcode.cn/problems/pond-sizes-lcci/,网格图,中等,否,,,,
+面试题 17.05,字母与数字,https://leetcode.cn/problems/find-longest-subarray-lcci/,前缀和与哈希表,中等,否,,,,
