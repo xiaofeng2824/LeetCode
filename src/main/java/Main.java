@@ -14,23 +14,29 @@ import java.util.HashMap;
 // 注意类名必须为 Main, 不要有任何 package xxx 信息
 public class Main {
 
-    public static List<Integer> findDisappearedNumbers(int[] nums) {
-        int[] arr = new int[nums.length + 1];
-        for (int i = 0; i < nums.length; i++) {
-            arr[nums[i]] = 1;
+    public static int lengthOfLongestSubstring(String s) {
+
+        // 边界处理
+        if (s.length() < 2) {
+            return s.length();
         }
-        List<Integer> list = new ArrayList<>();
-        for (int i = 1; i <= nums.length; i++) {
-            if (arr[i] != 1) {
-                list.add(i);
+        int res = 0, l = 0, r = 0;
+        while (r < s.length() - 1) {
+            if (!s.substring(l, r + 1).contains(s.charAt(r + 1) + "")) {
+                r++;
+            } else {
+                r++;
+                l = l + s.substring(l, r + 1).indexOf(s.charAt(r)) + 1;
             }
+            res = Math.max(res, r - l + 1);
         }
-        return list;
+        return res;
     }
 
     public static void main(String[] args) {
-        int[] nums = ArrayUtils.stringToArray("[4,3,2,7,8,2,3,1]");
-        List<Integer> list = findDisappearedNumbers(nums);
-        System.out.println(list);
+
+        System.out.println(lengthOfLongestSubstring("abcabcbb"));
+        System.out.println(lengthOfLongestSubstring("bbbbb"));
+        System.out.println(lengthOfLongestSubstring("pwwkew"));
     }
 }

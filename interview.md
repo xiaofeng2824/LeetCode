@@ -406,9 +406,9 @@
 | 219 | [存在重复元素 II](https://leetcode.cn/problems/contains-duplicate-ii/) | 简单 | 扩展 | 扩展 | — | — | ✅ |
 | 242 | [有效的字母异位词](https://leetcode.cn/problems/valid-anagram/) | 简单 | 扩展 | 扩展 | — | [myString/String_04.java](src/main/java/myString/String_04.java) | ✅ |
 | 383 | [赎金信](https://leetcode.cn/problems/ransom-note/) | 简单 | 扩展 | 扩展 | — | — | ✅ |
-| 387 | [字符串中的第一个唯一字符](https://leetcode.cn/problems/first-unique-character-in-a-string/) | 简单 | 扩展 | 扩展 | — | [myString/FirstSingleChar.java](src/main/java/myString/FirstSingleChar.java) |  |
-| 448 | [找到所有数组中消失的数字](https://leetcode.cn/problems/find-all-numbers-disappeared-in-an-array/) | 简单 | 扩展 | 扩展 | — | — |  |
-| 454 | [四数相加 II](https://leetcode.cn/problems/4sum-ii/) | 中等 | 扩展 | 扩展 | — | [myArray/FourNumAdd.java](src/main/java/myArray/FourNumAdd.java) |  |
+| 387 | [字符串中的第一个唯一字符](https://leetcode.cn/problems/first-unique-character-in-a-string/) | 简单 | 扩展 | 扩展 | — | [myString/FirstSingleChar.java](src/main/java/myString/FirstSingleChar.java) | ✅ |
+| 448 | [找到所有数组中消失的数字](https://leetcode.cn/problems/find-all-numbers-disappeared-in-an-array/) | 简单 | 扩展 | 扩展 | — | — | ✅ |
+| 454 | [四数相加 II](https://leetcode.cn/problems/4sum-ii/) | 中等 | 扩展 | 扩展 | — | [myArray/FourNumAdd.java](src/main/java/myArray/FourNumAdd.java) | ✅ |
 
 ### 4.2 双指针 / 滑动窗口（7 题）
 
