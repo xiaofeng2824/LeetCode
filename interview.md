@@ -126,8 +126,8 @@
 | 题号 | 题目 | 难度 | 优先级 | 来源 | 要点 | 已有题解 | 状态 |
 |---:|---|---|---|---|---|---|---|
 | 3 | [无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/) | 中等 | P0 | 热100 + 原稿 | 滑窗 + set/哈希 | [myString/LengthOfLongestSubstring.java](src/main/java/myString/LengthOfLongestSubstring.java) |  |
-| 11 | [盛最多水的容器](https://leetcode.cn/problems/container-with-most-water/) | 中等 | P0 | 热100 + 原稿 | 对撞指针 | [myArray/HowMuchWater2.java](src/main/java/myArray/HowMuchWater2.java) |  |
-| 15 | [三数之和](https://leetcode.cn/problems/3sum/) | 中等 | P0 | 热100 + 原稿 | 排序 + 双指针 + 去重 | [myArray/SumOfThreeNum.java](src/main/java/myArray/SumOfThreeNum.java) |  |
+| 11 | [盛最多水的容器](https://leetcode.cn/problems/container-with-most-water/) | 中等 | P0 | 热100 + 原稿 | 对撞指针 | [myArray/HowMuchWater2.java](src/main/java/myArray/HowMuchWater2.java) | ✅ |
+| 15 | [三数之和](https://leetcode.cn/problems/3sum/) | 中等 | P0 | 热100 + 原稿 | 排序 + 双指针 + 去重 | [myArray/SumOfThreeNum.java](src/main/java/myArray/SumOfThreeNum.java) | ✅ |
 | 26 | [删除有序数组中的重复项](https://leetcode.cn/problems/remove-duplicates-from-sorted-array/) | 简单 | P0 | 补充 | — | — |  |
 | 42 | [接雨水](https://leetcode.cn/problems/trapping-rain-water/) | 困难 | P0 | 热100 + 原稿 | 双指针 / 单调栈 | [myArray/HowMuchWater.java](src/main/java/myArray/HowMuchWater.java) |  |
 | 76 | [最小覆盖子串](https://leetcode.cn/problems/minimum-window-substring/) | 困难 | P0 | 热100 + 原稿 | 变长滑窗 | — |  |

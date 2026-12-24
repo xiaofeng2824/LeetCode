@@ -14,29 +14,26 @@ import java.util.HashMap;
 // 注意类名必须为 Main, 不要有任何 package xxx 信息
 public class Main {
 
-    public static int lengthOfLongestSubstring(String s) {
+    public static int maxArea(int[] height) {
 
-        // 边界处理
-        if (s.length() < 2) {
-            return s.length();
-        }
-        int res = 0, l = 0, r = 0;
-        while (r < s.length() - 1) {
-            if (!s.substring(l, r + 1).contains(s.charAt(r + 1) + "")) {
-                r++;
+        int maxArea = 0;
+        int l = 0, r = height.length - 1;
+        while (l < r) {
+            int area = Math.min(height[l], height[r]) * (r - l);
+            maxArea = Math.max(maxArea, area);
+            if (height[l] > height[r]) {
+                r--;
             } else {
-                r++;
-                l = l + s.substring(l, r + 1).indexOf(s.charAt(r)) + 1;
+                l++;
             }
-            res = Math.max(res, r - l + 1);
+
         }
-        return res;
+        return maxArea;
     }
 
     public static void main(String[] args) {
-
-        System.out.println(lengthOfLongestSubstring("abcabcbb"));
-        System.out.println(lengthOfLongestSubstring("bbbbb"));
-        System.out.println(lengthOfLongestSubstring("pwwkew"));
+        // int[] heights = ArrayUtils.stringToArray("[1,8,6,2,5,4,8,3,7]");
+        int[] heights = ArrayUtils.stringToArray("[1,1]");
+        System.out.println(maxArea(heights));
     }
 }
